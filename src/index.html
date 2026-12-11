@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>じゃんけんアプリ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1 class="title">じゃんけんアプリ</h1>
+
+    <!-- 手の選択ボタン (FR-001) -->
+    <section class="choice-section">
+      <p class="instruction">手を選んでください</p>
+      <div class="choice-buttons">
+        <button class="choice-btn" data-hand="グー">✊<span>グー</span></button>
+        <button class="choice-btn" data-hand="チョキ">✌️<span>チョキ</span></button>
+        <button class="choice-btn" data-hand="パー">🖐<span>パー</span></button>
+      </div>
+    </section>
+
+    <!-- 対戦結果表示エリア (FR-004) -->
+    <section class="result-section" id="result-section" aria-live="polite">
+      <div class="result-hands">
+        <div class="hand-display">
+          <span class="hand-label">あなた</span>
+          <span class="hand-value" id="user-hand">―</span>
+        </div>
+        <div class="vs-label">VS</div>
+        <div class="hand-display">
+          <span class="hand-label">CPU</span>
+          <span class="hand-value" id="cpu-hand">―</span>
+        </div>
+      </div>
+      <p class="outcome" id="outcome"></p>
+    </section>
+
+    <!-- スコアボード (FR-005) -->
+    <section class="scoreboard">
+      <div class="score-item">
+        <span class="score-label">勝ち</span>
+        <span class="score-value" id="score-wins">0</span>
+      </div>
+      <div class="score-item">
+        <span class="score-label">負け</span>
+        <span class="score-value" id="score-losses">0</span>
+      </div>
+      <div class="score-item">
+        <span class="score-label">あいこ</span>
+        <span class="score-value" id="score-draws">0</span>
+      </div>
+    </section>
+
+    <!-- リセットボタン (FR-006) -->
+    <button class="reset-btn" id="reset-btn">リセット</button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
